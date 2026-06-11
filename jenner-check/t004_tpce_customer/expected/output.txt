@@ -1,0 +1,17 @@
+                                       TPC-E Customer - Deduplicated and Cleaned                                        
+
+  Obs  CUSTID                                                                                                  NAME                                               ADDR1                            CITY                 STATE    ZIP  CUSTTYPEID
+    1       0  Specialty Teleconstructors Inc                                                                        Suite 999                                           Columbia                        SC                    29260  F
+    2       1  Room Plus Incorporated                                                                                Suite 836                                           Clinton                         MI                    49236  C
+    3       2  Motts Holdings Corporation                                                                            Suite 999                                           Tallahassee                     FL                    32304  E
+    4       3  Beckman Coulter Incorporated                                                                          Suite 999                                           Fairfax                         VA                    22035  E
+    5       4  Global Solutions Company                                                                              Suite 101                                           Denver                          CO                    80201  C
+    6       5  Pharma Dynamics Incorporated                                                                          Suite 202                                           Chicago                         IL                    60601  F
+    7       6  Health Sciences Incorporated                                                                          Suite 303                                           Seattle                         WA                    98101  E
+    8       7  Pacific Holdings Company                                                                              Suite 999                                           San Francisco                   CA                    94102  C
+    9       8  National Systems Incorporated                                                                         Suite 404                                           Austin                          TX                    78701  F
+   10       9  Great Lakes Corporation                                                                               Suite 505                                           Cleveland                       OH                    44114  C
+   11      10  Alpha Partners Incorporated                                                                           Suite 999                                           Princeton                       NJ                    8540   E
+   12      11  Tech Works Incorporated                                                                               Suite 606                                           Boston                          MA                    2110   C
+   13      12  Southern Systems Corporation                                                                          Suite 707                                           Atlanta                         GA                    30301  F
+

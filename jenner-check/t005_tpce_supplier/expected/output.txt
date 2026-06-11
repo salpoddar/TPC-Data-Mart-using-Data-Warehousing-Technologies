@@ -1,0 +1,14 @@
+                                                TPC-E Supplier - Cleaned                                                
+
+  Obs  SUPPLIERID                                                                                                  NAME                                      CITY       STATE    ZIP
+    1           1  Specialty Teleconstructors Inc                                                                        Salinas                                   CA          93905
+    2           2  Sinclair Broadcast Group Incorporated                                                                 Clinton                                   MI          49236
+    3           3  Black Hills Corp                                                                                      Tallahassee                               FL          32304
+    4           4  Immunex Corp                                                                                          Fairfax                                   VA          22035
+    5           5  National Grid Inc                                                                                     New York                                  NY          10022
+    6           6  Pacific Gas Electric Incorporated                                                                     San Francisco                             CA          94105
+    7           7  MedTech Solutions Inc                                                                                 Boston                                    MA           2110
+    8           8  Apex Industries Incorporated                                                                          Houston                                   TX          77001
+    9           9  Delta Systems Inc                                                                                     Austin                                    TX          78701
+   10          10  Horizon Healthcare Incorporated                                                                       Chicago                                   IL          60601
+

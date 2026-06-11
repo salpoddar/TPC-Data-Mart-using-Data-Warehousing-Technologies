@@ -1,0 +1,14 @@
+                                      PEC Product - Cleaned with Supplier Details                                       
+
+  Obs  SUPPLIER_ID       SUPPLIER_ADDR1  SUPPLIER_ADDR2  SUPPLIER_CITY  SUPPLIER_STATE  SUPPLIER_ZIP  PRODID                           PRODDESCRIPTION  PRICE1  PRICE2  UNITCOST  SUPPLIERNAME  PRODUCTTYPEID
+    1  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              1  Enumerator Polishing  Equipment           164.97  142.53         .  PEC                       3
+    2  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              2  Planetesimal Manufacturing  Equipment     347.28     307         .  PEC                       2
+    3  9002         21 E Bullard Avenue  1               Stratford      NY              13470              3  Tailor Jacks                              509.78  429.74    399.66  TPC West                 15
+    4  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              4  Miniaturizing Manufacturing  Equipment    456.24  379.59         .  PEC                       2
+    5  9003         20021 Barnes Road    1               Fresno         CA              93650              5  Sorting Machine                              120      99        85  TPC East                  1
+    6  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              6  Cleaning Supplies Kit                       45.5      39        30  PEC                       5
+    7  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              7  Paper Shredder                             89.99      79        60  PEC                       6
+    8  9002         21 E Bullard Avenue  1               Stratford      NY              13470              8  Widget Polishing  Equipment                  200     175       150  TPC West                  3
+    9  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563              9  Industrial Cleaning  Equipment               500     450       400  PEC                       3
+   10  9001         29843 Klingon Road   Dept #2         Naperville     IL              60563             28  Laser Scanner                                300     250       200  PEC                       3
+

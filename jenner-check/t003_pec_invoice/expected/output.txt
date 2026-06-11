@@ -1,0 +1,14 @@
+                                    PEC Invoice - Cleaned Dates and Shipping Methods                                    
+
+  Obs  INVOICE  CUSTID   SALESDATE  PRODID  AMT  QTY  SHIPMETHOD  PAYMENTMETHOD   ORDERDATE
+    1        1      29  2009-07-19      25  317   20  air         cod            2009-07-05
+    2        2      29  2005-11-21      40  341  193  air         cod            2005-11-09
+    3        3      29  2009-07-13      13  314   78  train       cod            2009-06-15
+    4        4      29  2009-07-12      28  152   54  train       cod            2009-06-28
+    5        5      33  2008-05-16      21  355  104  train       cod            2009-05-31
+    6        6      25  2008-04-15      30  200   50  truck       charge         2008-04-10
+    7        7      30  2007-08-22      15  450   75  truck       charge         2007-07-18
+    8        8   25563  2005-07-15      28  116  100  air         charge         2007-07-10
+    9    12485      33  2009-04-01      21  355  104  train       cod            2009-05-31
+   10       10      45  2009-08-05      18  220   40  truck       cod            2009-08-01
+

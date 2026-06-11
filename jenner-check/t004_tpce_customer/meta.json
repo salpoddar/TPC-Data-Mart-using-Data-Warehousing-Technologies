@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_tpce_customer",
+  "source_file": "SAS Files/TPC E/program/TPCE_customer.sas",
+  "source_blob_sha": "bef1c93698f92ec88d35b08bd9758944242b0722",
+  "source_commit": "6984a382b287731c3a080cbe24d5826e4a5eedd3",
+  "tier": "real_data",
+  "notes": "TPC-E customer-cleaning script; deduplicates by CustID using PROC SORT noduprecs, pads short ZIPs to 5 digits, expands Inc/Co/Corp abbreviations via FINDW+TRANWRD, strips periods and hyphens from names using COMPRESS; adapted by repointing INFILE, replacing LIBNAME MyLib with WORK, converting DATA MODIFY to DATA SET, swapping PROC EXPORT for PROC PRINT"
+}

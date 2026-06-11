@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_pec_invoice",
+  "source_file": "SAS Files/PEC SAS cleaning Files/PECinvoice.sas",
+  "source_blob_sha": "8bab2394a771ac82d7e4bfc591cb35daabfa1316",
+  "source_commit": "6984a382b287731c3a080cbe24d5826e4a5eedd3",
+  "tier": "real_data",
+  "notes": "PEC invoice date-normalization script; corrects specific invoice records, normalizes mixed MM/DD/YY and YYYYMM-DD date formats to YYYY-MM-DD using SCAN/TRANSLATE/CATS, fixes shipping method typos (trran/trainn→train, aiir→air, trick/tuck→truck); adapted by repointing INFILE, replacing LIBNAME MYLIB with WORK, converting DATA MODIFY to DATA SET, and swapping PROC EXPORT for PROC PRINT"
+}

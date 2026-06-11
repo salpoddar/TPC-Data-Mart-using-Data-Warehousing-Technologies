@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_tpce_supplier",
+  "source_file": "SAS Files/TPC E/program/TPCE_supplier.sas",
+  "source_blob_sha": "5256e54fef82b7e5bc6f47fe036ccdfac122ce21",
+  "source_commit": "6984a382b287731c3a080cbe24d5826e4a5eedd3",
+  "tier": "real_data",
+  "notes": "TPC-E supplier-cleaning script; deduplicates by SupplierID via PROC SORT noduprecs, trims address fields, expands Inc abbreviation using FINDW+TRANWRD, strips periods from company names using COMPRESS; adapted by repointing INFILE, replacing LIBNAME MyLib with WORK, converting DATA MODIFY to DATA SET, swapping PROC EXPORT for PROC PRINT"
+}
