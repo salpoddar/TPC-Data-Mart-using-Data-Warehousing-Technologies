@@ -1,0 +1,14 @@
+                                                 PEC Customer - Cleaned                                                 
+
+  Obs  CUSTID                                      NAME                                               ADDR1                  CITY                 STATE    ZIP                  CUSTTYPE      ADDR2
+    1       1  Haynes                                    2920 Auctor Street                                  Syracuse              DE                    56656  US Government             Suite 999
+    2       2  Rudyard-Knapp                             9261 Nulla Street                                   Sault Ste. Marie      LA                    94298  State/Local Government    Suite 999
+    3       3  Baxter May                                796-2366 Vel Avenue                                 Meriden               FL                    58328  Commercial                Suite 999
+    4       4  Maya Brewer                               P O  Box 825                                        Syracuse              DE                    56656  US Government             Suite 999
+    5       5  Ace Corp Inc.                             10 Main Drive                                       Portland              OR                    97201  Commercial                Suite 999
+    6       6  Johnson Co.                               5 Oak Road                                          Boston                MA                    98297  Education                 Suite 999
+    7       7  Smith Inc                                 20 Pine Avenue                                      Dallas                TX                    75201  Commercial                Suite 999
+    8       8  Anderson Incorporated                     100 Elm Blvd                                        Chicago               IL                    60601  Education                 Suite 999
+    9       9  Tech Solutions Inc                        200 Market Avenue                                   Denver                CO                    80202  Commercial                Suite 999
+   10      10  Global Ventures Inc.                      300 River Road                                      Austin                TX                    78701  Education                 Suite 999
+

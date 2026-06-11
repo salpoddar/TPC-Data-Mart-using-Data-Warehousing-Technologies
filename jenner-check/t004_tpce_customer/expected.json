@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-11T23:57:32.947443+00:00",
+  "_captured_run_id": "r_019eb91e56e876c0a6e0ac3d0a2cd6dc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 2 duplicate observations were deleted",
+    "NOTE: PROC PRINT completed: 13 observations printed"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
